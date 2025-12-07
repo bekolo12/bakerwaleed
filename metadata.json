@@ -1,0 +1,5 @@
+{
+  "name": "Team Performance Dashboard",
+  "description": "A high-fidelity dark mode dashboard for tracking team SLA compliance, ticket volume, and shift distribution using Recharts and Tailwind CSS.",
+  "requestFramePermissions": []
+}
